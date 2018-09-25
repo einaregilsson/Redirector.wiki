@@ -1,0 +1,138 @@
+<h3>Examples</h3>
+		
+		<ol>
+			<li>
+				<strong><a name="ex1"></a>Static redirect</strong><br/>
+				
+				<table>
+					<tr>
+						<th>Example URL:</th>
+						<td class="url">http://example.com/foo</td>
+					</tr>
+					<tr>
+						<th>Include pattern:</th>
+						<td class="pattern">http://example.com/foo</td>
+					</tr>
+					<tr>
+						<th>Redirect to:</th>
+						<td class="pattern">http://example.com/bar</td>
+					</tr>
+					<tr>
+						<th>Pattern type:</th>
+						<td>Wildcard</td>
+					</tr>
+					<tr>
+						<th>Example result:</th>
+						<td class="url">http://example.com/bar</td>
+					</tr>
+				</table>
+			</li>
+			<li>
+				<strong><a name="ex2"></a>Redirect using query string parameter and wildcards</strong><br/>
+				<table>
+					<tr>
+						<th>Example URL:</th>
+						<td class="url">http://example.com/index.php?id=12345&amp;a=b</td>
+					</tr>
+					<tr>
+						<th>Include pattern:</th>
+						<td class="pattern">http://example.com/index.php?id=*&amp;a=b</td>
+					</tr>
+					<tr>
+						<th>Redirect to:</th>
+						<td class="pattern">http://example.com/printerfriendly.php?id=$1&amp;a=b</td>
+					</tr>
+					<tr>
+						<th>Pattern type:</th>
+						<td>Wildcard</td>
+					</tr>
+					<tr>
+						<th>Example result:</th>
+						<td class="url">http://example.com/printerfriendly.php?id=12345&amp;a=b</td>
+					</tr>
+				</table>
+			</li>
+			<li>
+				<strong><a name="ex3"></a>Redirect using query string parameter and regular expressions</strong><br/>
+
+				<table>
+					<tr>
+						<th>Example URL:</th>
+						<td class="url">http://example.com/index.php?id=12345&amp;a=b</td>
+					</tr>
+					<tr>
+						<th>Include pattern:</th>
+						<td class="pattern">http://example.com/index.php\?id=(\d+)&amp;a=b</td>
+					</tr>
+					<tr>
+						<th>Redirect to:</th>
+						<td class="pattern">http://example.com/printerfriendly.php?id=$1&amp;a=b</td>
+					</tr>
+					<tr>
+						<th>Pattern type:</th>
+						<td>Regular Expression</td>
+					</tr>
+					<tr>
+						<th>Example result:</th>
+						<td class="url">http://example.com/printerfriendly.php?id=12345&amp;a=b</td>
+					</tr>
+				</table>
+			</li>
+			<li>
+				<strong><a name="ex4"></a>Redirect to a different folder using wildcards</strong><br/>
+				The exclude pattern makes sure that there is only one folder there, so for instance
+				 <span class="url">http://example.com/category/fish/cat/mouse/index.php</span> would not match.
+
+				<table>
+					<tr>
+						<th>Example URL:</th>
+						<td class="url">http://example.com/category/fish/index.php</td>
+					</tr>
+					<tr>
+						<th>Include pattern:</th>
+						<td class="pattern">http://example.com/category/*/index.php</td>
+					</tr>
+					<tr>
+						<th>Exclude pattern:</th>
+						<td class="pattern">http://example.com/category/*/*/index.php</td>
+					</tr>
+					<tr>
+						<th>Redirect to:</th>
+						<td class="pattern">http://example.com/category/cat/index.php</td>
+					</tr>
+					<tr>
+						<th>Pattern type:</th>
+						<td>Wildcard</td>
+					</tr>
+					<tr>
+						<th>Example result:</th>
+						<td class="url">http://example.com/category/cat/index.php</td>
+					</tr>
+				</table>
+			</li>
+			<li>
+				<strong><a name="ex5"></a>Redirect http to https using wildcards</strong><br/>
+				<table>
+					<tr>
+						<th>Example URL:</th>
+						<td class="url">http://mail.google.com/randomcharacters</td>
+					</tr>
+					<tr>
+						<th>Include pattern:</th>
+						<td class="pattern">http://mail.google.com*</td>
+					</tr>
+					<tr>
+						<th>Redirect to:</th>
+						<td class="pattern">https://mail.google.com$1</td>
+					</tr>
+					<tr>
+						<th>Pattern type:</th>
+						<td>Wildcard</td>
+					</tr>
+					<tr>
+						<th>Example result:</th>
+						<td class="url">https://mail.google.com/randomcharacters</td>
+					</tr>
+				</table>
+			</li>
+		</ol>
