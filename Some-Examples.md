@@ -1,4 +1,4 @@
-Some examples of how some redirects (using Wildcards, instead of regular expressions),
+Some examples of how some redirects (using Wildcard Pattern Type, instead of regular expressions),
 
 # **Dereferer Removal**
 Include pattern:  http*://*dereferer.org/?*
