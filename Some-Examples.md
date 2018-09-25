@@ -37,5 +37,6 @@ https://m.webnovel.com/book/9240018005002505 → https://www.webnovel.com/book/9
 
 ***
 
-Hoping others will add some Regular expressions one, so I can incorporate them...  :)
+Hoping others will add some more Regular expressions (beyond the ones in the help file), so I can better understand and incorporate them...  :)
+
 
