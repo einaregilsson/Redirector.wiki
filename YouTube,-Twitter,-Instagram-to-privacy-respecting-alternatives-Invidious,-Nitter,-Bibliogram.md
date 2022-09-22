@@ -14,7 +14,7 @@
 5. Pattern type: Wildcard
 6. Pattern description is also optional.
 
-# Instagram to Bibliogram
+# Instagram to Bibliogram:
 1. Description is optional but better to use Instagram to bibliogram for understandability of Redirect.
 2. Example URL can be any instagram URL.
 3. Include pattern: https://www.instagram.com/*
