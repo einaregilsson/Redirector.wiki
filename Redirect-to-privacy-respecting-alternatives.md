@@ -1,4 +1,4 @@
-# YouTube to Invidious:
+# YouTube to Invidious
 1. Description is optional but better to use YouTube to Invidious for understandability of Redirect.
 2. Example URL can be any youtube URL.
 3. Include pattern: https://www.youtube.com/*
@@ -6,7 +6,7 @@
 5. Pattern type: Wildcard
 6. Pattern description is also optional.
 
-# Twitter to Nitter:
+# Twitter to Nitter
 1. Description is optional but better to use Twitter to nitter for understandability of Redirect.
 2. Example URL can be any twitter URL.
 3. Include pattern: https://twitter.com/*
