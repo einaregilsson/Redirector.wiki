@@ -13,11 +13,3 @@
 4. Use any one of the [nitter public instances](https://github.com/zedeus/nitter/wiki/Instances). For now, I use nitter.net. Redirect to: https://nitter.net/$1
 5. Pattern type: Wildcard
 6. Pattern description is also optional.
-
-# Instagram to Bibliogram:
-1. Description is optional but better to use Instagram to bibliogram for understandability of Redirect.
-2. Example URL can be any instagram URL.
-3. Include pattern: https://www.instagram.com/*
-4. Use any one of the [Bibliogram public instances](https://git.sr.ht/~cadence/bibliogram-docs/tree/master/docs/Instances.md). For now, I use bibliogram.art. Redirect to: https://bibliogram.art/u/$1
-5. Pattern type: Wildcard
-6. Pattern description is also optional.
