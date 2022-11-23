@@ -34,6 +34,16 @@ Example:
 https://m.webnovel.com/book/9240018005002505 → https://www.webnovel.com/book/9240018005002505 
 
 
+***
+# **Redirect Only Individual Videos From YouTube To Piped**
+Include pattern: http*://www.youtube.com/watch?v=*
+
+Redirect to: https://piped.kavin.rocks/$1
+
+Example: https://www.youtube.com/watch?v=dQw4w9WgXcQ → https://piped.kavin.rocks/dQw4w9WgXcQ
+
+
+
 
 ***
 
