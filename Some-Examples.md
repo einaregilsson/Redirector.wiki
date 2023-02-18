@@ -44,7 +44,7 @@ Example: https://www.youtube.com/watch?v=dQw4w9WgXcQ → https://piped.kavin.roc
 
 
 ***
-# **youtu.be_piped_fix
+# **youtu.be_piped_fix**
 Include pattern: https://piped.kavin.rocks/*&feature=youtu.be
 
 Redirect to: https://piped.kavin.rocks/$1
