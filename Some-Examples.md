@@ -36,7 +36,7 @@ https://m.webnovel.com/book/9240018005002505 → https://www.webnovel.com/book/9
 
 ***
 # **Redirect Only Individual Videos From YouTube To Piped**
-Include pattern: http*://www.youtube.com/watch?v=*
+Include pattern: https://www.youtube.com/watch?v=*
 
 Redirect to: https://piped.kavin.rocks/watch?v=$1
 
@@ -53,6 +53,16 @@ Example: https://www.youtube.com/watch?v=dQw4w9WgXcQ&feature=youtu.be → https:
 
 
 ***
+# **Legacy CurseForge Redirect**
+Include pattern: https://www.curseforge.com/*
+
+Redirect to: https://legacy.curseforge.com/$1
+
+Example: https://www.curseforge.com/minecraft/mc-mods/pinkys-misc-biomes-and-mobs → https://legacy.curseforge.com/minecraft/mc-mods/pinkys-misc-biomes-and-mobs
+
+
+***
+
 
 Hoping others will add some more Regular expressions (beyond the ones in the help file), so I can better understand and incorporate them...  :)
 
